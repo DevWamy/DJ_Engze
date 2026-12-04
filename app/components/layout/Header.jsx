@@ -11,10 +11,10 @@ export default function Header() {
       <a
         className="site-logo"
         href="/"
-        aria-label="BLA DJ - Accueil"
+        aria-label="DJ ENGZE - Accueil"
         onClick={closeMenu}
       >
-        BLA <span>DJ</span>
+        <img src="/images/LOGO_ENGZE.png" alt="DJ ENGZE" />
       </a>
 
       <button

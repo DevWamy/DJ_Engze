@@ -1,5 +1,7 @@
 
-/* Base du site BLA DJ */
+/* Base du site DJ ENGZE */
+
+@import "./styles/variables.css";
 
 :root {
   font-family: Arial, sans-serif;

@@ -1,0 +1,205 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 3rem;
+  min-height: 600px;
+  padding: 5rem 8%;
+  background-color: #111;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.hero-content h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 600;
+  line-height: 1.1;
+  color: #f5f5f5;
+  margin: 0 0 1.5rem;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-vintage);
+  font-size: 1.1rem;
+  color: #d4af37;
+  letter-spacing: 0.08em;
+  margin: 0 0 1rem;
+}
+
+.hero-description {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #d0d0d0;
+  max-width: 480px;
+  margin: 0 0 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.hero-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.85rem 1.4rem;
+  border: 1px solid #d4af37;
+  border-radius: 4px;
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.hero-actions a:first-child {
+  background-color: #d4af37;
+  color: #111;
+}
+
+
+.hero-actions a:last-child {
+  background-color: transparent;
+  color: #f5f5f5;
+}
+
+
+.hero-actions a:hover {
+  box-shadow:
+    0 0 8px rgba(212, 175, 55, 0.45),
+    0 0 18px rgba(212, 175, 55, 0.25);
+}
+
+.hero-actions a:first-child:hover {
+  box-shadow:
+    0 0 8px rgba(245, 245, 245, 0.7),
+    0 0 18px rgba(245, 245, 245, 0.4);
+}
+
+
+/* MOSAÏQUE HEXAGONALE */
+
+.hero-gallery {
+  position: relative;
+  width: min(100%, 375px);
+  aspect-ratio: 375 / 390;
+  justify-self: end;
+}
+
+/* Forme commune des 7 hexagones */
+.hero-hex {
+  position: absolute;
+  width: 40%;
+  aspect-ratio: 15 / 13;
+  background-color: #d4af37;
+
+  clip-path: polygon(
+    25% 0,
+    75% 0,
+    100% 50%,
+    75% 100%,
+    25% 100%,
+    0 50%
+  );
+
+  transform: scale(0.93);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+/* Positionnement : une cellule centrale et six autour */
+.hero-hex--center {
+  left: 30%;
+  top: 33.333%;
+}
+
+.hero-hex--top {
+  left: 30%;
+  top: 0;
+}
+
+.hero-hex--bottom {
+  left: 30%;
+  top: 66.667%;
+}
+
+.hero-hex--upper-left {
+  left: 0;
+  top: 16.667%;
+}
+
+.hero-hex--upper-right {
+  left: 60%;
+  top: 16.667%;
+}
+
+.hero-hex--lower-left {
+  left: 0;
+  top: 50%;
+}
+
+.hero-hex--lower-right {
+  left: 60%;
+  top: 50%;
+}
+
+/* Photo avec contour doré */
+.hero-hex img {
+  position: absolute;
+  inset: 2px;
+  width: calc(100% - 4px);
+  height: calc(100% - 4px);
+  object-fit: cover;
+  filter: brightness(0.78) saturate(0.60) blur(1.2px);
+  transition:
+    filter 0.4s ease,
+    transform 0.4s ease;
+
+  clip-path: polygon(
+    25% 0,
+    75% 0,
+    100% 50%,
+    75% 100%,
+    25% 100%,
+    0 50%
+  );
+}
+
+/* Survol */
+.hero-hex:hover {
+  transform: scale(0.98);
+  z-index: 2;
+  filter: drop-shadow(0 0 5px rgba(212, 175, 55, 0.55));
+}
+
+.hero-hex:hover img {
+  filter: brightness(1) saturate(1) blur(0);
+  transform: scale(1.08);
+}
+
+/* RESPONSIVE */
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 4rem 6%;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .hero-gallery {
+    width: min(100%, 410px);
+    aspect-ratio: 375 / 390;
+  } 
+
+  
+}

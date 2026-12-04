@@ -1,4 +1,4 @@
-
+import Hero from "../components/home/Hero";
 export function meta() {
   return [
     { title: "DJ ENGZE | DJ et location de matériel événementiel" },
@@ -13,8 +13,7 @@ export function meta() {
 export default function Home() {
   return (
     <main>
-      <h1>DJ ENGZE</h1>
-      <p>Vos événements, notre passion.</p>
+      <Hero />
     </main>
   );
 }
