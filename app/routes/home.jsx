@@ -1,4 +1,6 @@
 import Hero from "../components/home/Hero";
+import Experience from "../components/home/Experience"
+
 export function meta() {
   return [
     { title: "DJ ENGZE | DJ et location de matériel événementiel" },
@@ -14,6 +16,8 @@ export default function Home() {
   return (
     <main>
       <Hero />
+      <Experience />
+
     </main>
   );
 }

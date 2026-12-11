@@ -5,15 +5,14 @@ export default function Hero() {
       <div className="hero-content">
         <p className="hero-eyebrow">DJ • Son • Lumière</p>
 
-        <h1>
+        <h1 className="hero-title">
           Vos événements,
           <br />
           notre passion.
         </h1>
 
         <p className="hero-description">
-          DJ ENGZE vous accompagne pour créer des moments inoubliables,
-          de la soirée privée au mariage.
+          L'instant vous appartient. À nous de faire vibrer votre événement.
         </p>
 
         <div className="hero-actions">

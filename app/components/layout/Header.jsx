@@ -14,7 +14,7 @@ export default function Header() {
         aria-label="DJ ENGZE - Accueil"
         onClick={closeMenu}
       >
-        <img src="/images/LOGO_ENGZE.png" alt="DJ ENGZE" />
+        <img src="/images/logo.png" alt="DJ ENGZE" />
       </a>
 
       <button

@@ -3,13 +3,13 @@
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
-  padding: 1.5rem 5%;
+  padding: 0.8rem 5%;
 
   position: relative;
   isolation: isolate;
   z-index: 0;
 
-  background-color: #111;
+  background-color: #0b0b0b;
   border-bottom: 1px solid #d4af37;
 
   outline: 1px solid rgba(212, 175, 55, 0.3);
@@ -21,7 +21,6 @@
   position: absolute;
   inset: 0;
   z-index: -2;
-
   background: url("/images/header_2.jpg") center right / cover no-repeat;
   filter: brightness(0.65) saturate(0.60) blur(2px);
 }
@@ -35,19 +34,23 @@
 
   background: linear-gradient(
     to right,
-    #111 0%,
-    #111 15%,
+    #0b0b0b 0%,
+    #0b0b0b 15%,
     rgba(17, 17, 17, 0.9) 35%,
     rgba(17, 17, 17, 0.5) 55%,
     transparent 85%
   );
 }
 
+.site-logo {
+  flex-shrink: 0;
+}
+
 .site-logo img {
   display: block;
-  width: auto;
-  max-width: 320px;
-  height: 120px;
+  width: 240px;
+  max-width: 100%;
+  height: auto;
   object-fit: contain;
 }
 

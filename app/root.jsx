@@ -11,19 +11,7 @@ import {
 import "./app.css";
 
 import Header from "./components/layout/Header";
-
-// export const links = () => [
-//   { rel: "preconnect", href: "https://fonts.googleapis.com" },
-//   {
-//     rel: "preconnect",
-//     href: "https://fonts.gstatic.com",
-//     crossOrigin: "anonymous",
-//   },
-//   {
-//     rel: "stylesheet",
-//     href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
-//   },
-// ];
+import Footer from "./components/layout/Footer";
 
 export const links = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -58,10 +46,11 @@ export function Layout({ children }) {
 
 export default function App() {
   return (
-  <>
+  <div className="app-layout">
     <Header />
     <Outlet />
-  </>
+    <Footer />
+  </div>
 );
 }
 
